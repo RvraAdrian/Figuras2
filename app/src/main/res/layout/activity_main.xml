@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RECTÁNGULO"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_base_rectangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Base"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/et_altura_rectangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Altura"
+            android:layout_marginTop="8dp"
+            android:inputType="numberDecimal"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btn_area_rectangulo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="Área"/>
+
+            <Button
+                android:id="@+id/btn_perimetro_rectangulo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Perímetro"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_resultado_rectangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado: --"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:background="#E3F2FD"
+            android:layout_marginTop="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TRIÁNGULO"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#4CAF50"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Para calcular el Área:"
+            android:textStyle="italic"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/et_base_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Base"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/et_altura_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Altura"
+            android:layout_marginTop="8dp"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btn_area_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Calcular Área"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Para calcular el Perímetro:"
+            android:textStyle="italic"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/et_lado1_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lado 1"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/et_lado2_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lado 2"
+            android:layout_marginTop="8dp"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/et_lado3_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lado 3"
+            android:layout_marginTop="8dp"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btn_perimetro_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Calcular Perímetro"/>
+
+        <TextView
+            android:id="@+id/tv_resultado_triangulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado: --"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:background="#E8F5E9"
+            android:layout_marginTop="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CÍRCULO"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF9800"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/et_radio_circulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Radio"
+            android:inputType="numberDecimal"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btn_area_circulo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="Área"/>
+
+            <Button
+                android:id="@+id/btn_perimetro_circulo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Perímetro"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_resultado_circulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado: --"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:background="#FFF3E0"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

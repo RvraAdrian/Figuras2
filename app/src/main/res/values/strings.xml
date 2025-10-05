@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="rect_ngulo">RECTÁNGULO</string>
+    <string name="base">Base</string>
+    <string name="altura">Altura</string>
+    <string name="rea">Área</string>
+    <string name="per_metro">Perímetro</string>
+</resources>
